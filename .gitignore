@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# virtual envs
+venv/
+.venv/
+.pi/
+
+# macOS
+.DS_Store
+
+# Training artifacts (regenerable; can be bulky)
+granite-pii-lora/
+
+# Synthetic data is small & reproducible — uncomment to exclude if you prefer
+# train.jsonl
+# val.jsonl
